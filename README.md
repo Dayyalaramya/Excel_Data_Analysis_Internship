@@ -47,3 +47,6 @@ Conclusion
 This project helped me gain practical experience in data cleaning, spreadsheet formulas, data analysis, PivotTables, PivotCharts, and dashboard creation.
 
 Note: The dataset contains sample data created for learning and demonstration purposes.
+## Dashboard Preview
+
+![Retail Sales Dashboard](dashboard.png)
